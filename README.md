@@ -240,6 +240,9 @@ http://localhost:3000
 
 ## 🎓 Academic Context
 
+Final Year Project – Computer Science and Applications
+Reva University, Bangalore, India  
+Academic Year: 2023–2026  
 This project is developed as a **Final Year Computer Science Project**, showcasing:
 
 * Full-stack web development

@@ -1,4 +1,4 @@
-# 🐞 GitHub Repository Bug Detector
+# 🐞 URL Bug Detector
 
 ## 📌 Project Overview
 

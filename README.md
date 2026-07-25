@@ -1,290 +1,247 @@
+<div align="center">
+
 # 🐞 URL Bug Detector
 
-## 📌 Project Overview
+### Intelligent GitHub Repository Analysis Platform
 
-**GitHub Repository Bug Detector** is a powerful full-stack web application designed to automatically analyze GitHub repositories for bugs, security vulnerabilities, performance issues, and code quality problems.
+Automatically analyze GitHub repositories to detect bugs, security vulnerabilities, performance issues, and code quality problems using static code analysis.
 
-This project leverages modern web technologies and static code analysis techniques to help developers identify and fix issues efficiently. It provides a detailed and interactive dashboard with actionable insights, making it a practical tool for improving software quality.
+<p>
 
+![Next.js](https://img.shields.io/badge/Next.js-React-black?style=for-the-badge&logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-38BDF8?style=for-the-badge&logo=tailwind-css)
 
+</p>
 
-## 🎯 Project Purpose
+---
 
-The primary goal of this project is to:
+## 🌐 Live Demo
 
-* Automatically detect bugs and vulnerabilities in code repositories
-* Improve code quality and maintainability
-* Assist developers in writing cleaner and more efficient code
-* Provide real-time analysis and detailed reports
+**Application**
 
-This project demonstrates the practical implementation of **static code analysis** and **full-stack development** in a real-world scenario.
+https://your-live-demo.com
 
+---
 
-## 🏗️ System Architecture
+## 📌 Overview
 
-This is a **full-stack application** consisting of:
+URL Bug Detector is a modern full-stack application that scans GitHub repositories to identify software defects, security vulnerabilities, performance bottlenecks, and maintainability issues.
 
-### 🔹 Frontend
+The application combines static code analysis with an interactive dashboard, enabling developers to understand code quality, prioritize fixes, and improve software reliability.
 
-* Built with **Next.js (React)**
-* Styled using **Tailwind CSS**
-* Provides an interactive and responsive UI
-* Displays analysis results with charts and dashboards
+---
 
-### 🔹 Backend
+## 🎯 Objectives
 
-* Developed using **Node.js with Express**
-* Written in **TypeScript**
-* Handles API requests and repository processing
+- Detect bugs automatically
+- Improve software quality
+- Identify security vulnerabilities
+- Analyze code complexity
+- Detect performance issues
+- Generate actionable reports
+- Help developers build maintainable software
 
-### 🔹 Analysis Engine
+---
 
-* Uses **Babel AST (Abstract Syntax Tree)** parsing
-* Performs deep code inspection
-* Applies multiple rule-based checks to detect issues
+## ✨ Core Features
 
+### 🔍 Repository Analysis
 
+- Scan public GitHub repositories
+- Repository cloning
+- Automatic source code parsing
+- Multi-language support
 
-## ✨ Key Features
+---
 
-### ✅ Multi-Language Support
+### 🐞 Bug Detection
 
-Supports analysis of:
+- Syntax validation
+- Logical issue detection
+- Runtime risk analysis
+- Code smell detection
 
-* JavaScript
-* TypeScript
-* Python
-* Java
-* And more
-
-
-
-### 🐛 Bug Detection
-
-Identifies:
-
-* Syntax errors
-* Logical mistakes
-* Runtime risk patterns
-* Code smells
-
-
+---
 
 ### 🔐 Security Analysis
 
-Detects:
+- Vulnerability detection
+- Unsafe coding practices
+- Security recommendations
 
-* Vulnerabilities
-* Unsafe coding practices
-* Potential attack points
+---
 
+### ⚡ Performance Analysis
 
-### ⚡ Performance Insights
+- Performance bottleneck detection
+- Duplicate code identification
+- Optimization suggestions
 
-* Identifies inefficient code patterns
-* Suggests optimization improvements
+---
 
+### 📊 Code Quality
 
+- Cyclomatic Complexity
+- Maintainability Index
+- Code Quality Score
+- Technical Debt Analysis
 
-### 📊 Code Complexity Analysis
-
-* Calculates **Cyclomatic Complexity**
-* Evaluates maintainability
-* Highlights difficult-to-maintain code
-
-
+---
 
 ### 📈 Interactive Dashboard
 
-* Real-time scanning updates
-* Visual representation of issues
-* Categorized results by severity
+- Real-time scan progress
+- Issue categorization
+- Severity overview
+- Repository statistics
+- File hotspot detection
 
+---
 
+### 📄 Reports
 
-### 🔥 File Hotspot Detection
+- Export analysis reports
+- JSON output
+- Repository summary
+- Issue breakdown
 
-* Highlights files with the most issues
-* Helps prioritize fixes
+---
 
-
-
-### 📤 Exportable Reports
-
-* Download results in **JSON format**
-* Useful for further processing or integration
-
-
-
-## 🔧 How It Works
-
-1. User enters a GitHub repository URL
-2. Backend clones the repository
-3. Code is parsed using AST techniques
-4. Analysis engine applies detection rules
-5. Issues are categorized and scored
-6. Results are displayed in the frontend dashboard
-
-
-
-## 📊 Analysis Categories
-
-### 🔴 Critical Issues
-
-* Security vulnerabilities
-* Syntax errors
-
-### 🟠 High Priority
-
-* Logical errors
-* Performance problems
-
-### 🟡 Medium / Low
-
-* Code smells
-* Maintainability issues
-
-### 🔵 Complexity Metrics
-
-* Code complexity score
-* Maintainability index
-* Optimization suggestions
-
-
-
-## 🚀 Tech Stack
+## 🏗️ System Architecture
 
 ### Frontend
 
-* Next.js
-* React
-* Tailwind CSS
+- Next.js
+- React
+- Tailwind CSS
+- Responsive Dashboard
+- Interactive Charts
 
 ### Backend
 
-* Node.js
-* Express.js
-* TypeScript
+- Node.js
+- Express.js
+- TypeScript
+- REST APIs
 
-### Tools & Libraries
+### Analysis Engine
 
-* Babel (AST Parsing)
-* GitHub APIs
-* REST APIs
+- Babel AST
+- Rule-Based Analysis
+- Static Code Inspection
 
+---
+
+## 📸 Application Screenshots
+
+> Add screenshots here.
+
+- Home Page
+- Repository Scanner
+- Analysis Dashboard
+- Security Report
+- Performance Report
+- Code Quality Dashboard
+
+---
+
+## 🚀 Technology Stack
+
+| Layer | Technologies |
+|--------|--------------|
+| Frontend | Next.js, React, Tailwind CSS |
+| Backend | Node.js, Express.js, TypeScript |
+| Analysis | Babel AST |
+| APIs | GitHub REST API |
+| Deployment | Vercel / Netlify |
+
+---
 
 ## 📁 Project Structure
 
+```
 project-root/
-│
-├── frontend/        # Next.js frontend application
-├── backend/         # Node.js backend server
-├── README.md        # Project documentation
+
+├── frontend/
+├── backend/
+├── README.md
 └── package.json
-
-
-
-
-## ⚙️ Installation & Setup
-
-### 1️⃣ Clone the Repository
-
-```bash
-git clone https://github.com/your-username/GitHub-Repository-Bug-Detector.git
-cd GitHub-Repository-Bug-Detector
 ```
 
 ---
 
-### 2️⃣ Install Dependencies
+## ⚙️ Installation
 
-#### Backend
+### Clone Repository
+
+```bash
+git clone https://github.com/your-username/url-bug-detector.git
+```
+
+### Backend
 
 ```bash
 cd backend
 npm install
+npm run dev
 ```
 
-#### Frontend
+### Frontend
 
 ```bash
 cd frontend
 npm install
-```
-
----
-
-### 3️⃣ Run the Application
-
-#### Start Backend
-
-```bash
-npm run dev
-```
-
-#### Start Frontend
-
-```bash
 npm run dev
 ```
 
 ---
 
-### 4️⃣ Open in Browser
+## 📈 Future Improvements
 
-```
-http://localhost:3000
-```
-
----
-
-## 🎓 Academic Context
-
-Final Year Project – Computer Science and Applications
-Reva University, Bangalore, India  
-Academic Year: 2023–2026  
-This project is developed as a **Final Year Computer Science Project**, showcasing:
-
-* Full-stack web development
-* Software engineering practices
-* Static code analysis techniques
-* API design and implementation
-* Problem-solving using real-world applications
-
-It reflects the ability to design and build a scalable system that solves practical developer challenges.
-
-
-
-## 📌 Future Enhancements
-
-* AI-based bug detection
-* CI/CD integration
-* Support for more programming languages
-* Real-time GitHub webhook scanning
-* User authentication & history tracking
+- AI-assisted bug detection
+- CI/CD integration
+- Additional language support
+- Repository history tracking
+- User authentication
+- Team collaboration
+- Advanced analytics
 
 ---
 
-## 🤝 Contribution
+## 🤝 Contributing
 
-Contributions are welcome!
-Feel free to fork the repository and submit a pull request.
+Contributions are welcome.
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Submit a pull request
 
 ---
 
-## 📜 License
+## 📄 License
 
-This project is for academic purposes and learning use.
+This project is released under the MIT License.
 
 ---
 
 ## 👨‍💻 Author
 
-**Sahazad Alam Ansiri**
-Final Year Computer Science Student
+**Sahzad Alam**
+
+Full Stack Developer | Software Engineer
+
+GitHub: https://github.com/sahazadalam
 
 ---
 
-## ⭐ Acknowledgment
+<div align="center">
 
-This project demonstrates the practical implementation of modern development tools and concepts to solve real-world software quality challenges.
+### ⭐ If you found this project useful, consider giving it a Star.
+
+Built with ❤️ using Next.js, React, TypeScript, Node.js, Express, and Tailwind CSS.
+
+</div>

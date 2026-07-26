@@ -22,7 +22,7 @@ Automatically analyze GitHub repositories to detect bugs, security vulnerabiliti
 
 **Application**
 
-https://your-live-demo.com
+https://sebugx.space
 
 ---
 
